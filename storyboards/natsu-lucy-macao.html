@@ -14,6 +14,22 @@ main{max-width:1240px;margin:auto;padding:22px 18px 70px}.toolbar{display:flex;g
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:14px;margin-top:14px}.shot{background:linear-gradient(160deg,#192640,#111a2d);border:1px solid var(--line);border-radius:16px;overflow:hidden}.shothead{padding:13px 15px;background:#1c2b47;display:flex;gap:12px;align-items:center;justify-content:space-between}.num{font-size:12px;color:#142034;background:var(--gold);border-radius:7px;padding:3px 8px;font-weight:900}.shothead h3{font-size:16px;margin:0;flex:1}.duration{font-size:12px;color:var(--cyan);white-space:nowrap}.shotbody{padding:14px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.tag{font-size:11px;padding:3px 8px;border-radius:99px;background:#263958;color:#c9dbf7}.tag.source{background:#3b2e27;color:#ffdaa0}.field{margin:10px 0}.field b{display:block;font-size:12px;color:var(--cyan);margin-bottom:3px}.field p{margin:0;color:#dce6f7;font-size:13px}.field .sourceText{color:#ffdca4}.prompt{background:#0c1424;border:1px solid #2c3d5d;border-radius:10px;padding:10px;margin-top:9px}.prompt summary{cursor:pointer;color:var(--gold);font-weight:800;font-size:13px}.prompt p{white-space:pre-wrap;font-size:12px;color:#dce6f7;margin:8px 0}.copyrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.copy{font-size:11px;padding:6px 9px}.copy:hover{border-color:var(--gold);color:var(--gold)}.note{border-left:3px solid var(--pink);padding:8px 10px;background:#251d31;border-radius:0 8px 8px 0;color:#f2dbe4;font-size:12px;margin-top:9px}
 .refs a{color:var(--cyan);text-decoration:none}.refs a:hover{text-decoration:underline}.footer{color:var(--muted);font-size:12px;margin-top:22px}.hidden{display:none!important}
 @media(max-width:600px){header{padding:22px 16px}.shothead{align-items:flex-start}.duration{white-space:normal;text-align:right}}
+
+.subtitleField{background:rgba(244,190,91,.055);border-left:3px solid #d6a24c;padding:12px 14px;border-radius:8px}.subtitleList{margin:8px 0 12px;padding-left:22px}.subtitleList li{margin:7px 0;display:flex;gap:12px;align-items:flex-start}.subtime{flex:0 0 88px;color:#d9ad62;font-size:12px;font-weight:700}.subline{color:var(--text,#eee);line-height:1.6}.subtitleField p{margin:7px 0}
+
+.audioPlan{margin-top:12px;padding:13px 15px;border:1px solid #6a5b37;border-radius:12px;background:#28243a}
+.audioPlan> b{color:var(--gold);display:block;margin-bottom:7px}
+.audioPlan p{margin:5px 0}
+.voiceoverSummary{border-color:#75623b;background:linear-gradient(135deg,#1c2940,#29253a)}
+.voiceoverSummary h2{color:var(--gold)}
+.voiceGroup{margin:16px 0;padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(8,15,29,.42)}
+.voiceGroup h3{margin:0 0 10px;color:var(--cyan)}
+.voiceLine{display:grid;grid-template-columns:58px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid rgba(120,145,180,.18)}
+.voiceLine:last-child{border-bottom:0}
+.voiceLine .voiceId{font-size:12px;color:var(--gold);font-weight:800}
+.voiceLine .voiceText{color:var(--text)}
+.voiceLine .pause{color:var(--muted);font-size:12px}
+@media(max-width:600px){.voiceLine{grid-template-columns:48px 1fr}}
 </style></head>
 <body>
 
@@ -22,7 +38,7 @@ main{max-width:1240px;margin:auto;padding:22px 18px 70px}.toolbar{display:flex;g
 <a href="./index.html" style="color:#dce6f7;text-decoration:none;border:1px solid #53627b;border-radius:9px;padding:7px 11px">☷ 全部分镜制作台</a>
 </nav>
 
-<header><div class="hero"><div><div class="kicker">FAIRY TAIL · STORYBOARD WORKSPACE</div><h1>寻找伊古尼尔的少年<br>与妖精尾巴的初次相遇</h1><p>上下集分镜制作台｜原作动画负责讲剧情，AI只补充原作未充分表现的情绪、环境与转场。按镜头标注素材来源，避免整条视频都变成AI画风。</p><div class="meta"><span class="pill">上集：波拉事件</span><span class="pill">下集：马卡欧营救</span><span class="pill">制作原则：原作动画为主，AI按需补充</span><span class="pill">原作：动画1—2集 / 漫画1—3话</span></div></div></div></header>
+<header><div class="hero"><div><div class="kicker">FAIRY TAIL · STORYBOARD WORKSPACE · SUBTITLE EDITION</div><h1>寻找伊古尼尔的少年<br>与妖精尾巴的初次相遇</h1><p>上下集分镜制作台｜原作动画负责讲剧情，AI只补充原作未充分表现的情绪、环境与转场。按镜头标注素材来源，避免整条视频都变成AI画风。</p><div class="meta"><span class="pill">上集：波拉事件</span><span class="pill">下集：马卡欧营救</span><span class="pill">制作原则：原作动画为主，AI按需补充</span><span class="pill">原作：动画1—2集 / 漫画1—3话</span></div></div></div></header>
 <main>
 <div class="section"><h2>全片画面策略｜原作动画为主，AI按需补充</h2><p>先剪原作动画主线：人物对话、战斗动作、关键事件和剧情反转优先使用对应集数的原作画面。AI只负责补充原作没有充分表现的环境空镜、情绪氛围、空间建立和转场，不要求每个镜头都生成AI画面。</p>
 <div class="globalgrid">
@@ -40,9 +56,11 @@ main{max-width:1240px;margin:auto;padding:22px 18px 70px}.toolbar{display:flex;g
 <p>⑥ 文件命名：原作素材按集数与时间码记录；AI资产命名 CHAR_角色名 / BG_场景名；AI镜头命名 U01_AI空镜、D03_AI情绪等。保留提示词与最终选用版本。</p>
 <p><b>一致性提醒：</b>四视图不是每个镜头的必做项。只在同一AI角色/场景需要多次复用时制作；其他镜头直接用原作画面或单张AI补充图即可。</p>
 </div>
+<div class="section voiceoverSummary"><h2>第一步｜AI配音专用·全片口播分句稿</h2><p><b>建议先在这里完成配音，再根据每句旁白的镜头编号，到下方分镜中寻找对应原作画面或制作AI补充画面。</b>稿件按20个镜头顺序拆句；可逐句或按镜头分批生成。方括号内是停顿提示，不需要读出来。完成配音后，再按实际音频时长调整画面长度与剪辑节奏。</p><div id="voiceoverLines"></div><div class="copyrow"><button class="copy" id="copyVoiceover">复制全片AI配音分句稿</button></div></div>
 <div class="toolbar"><div class="tabs"><button class="active" data-tab="up">上集｜波拉事件</button><button data-tab="down">下集｜马卡欧营救</button><button data-tab="all">全部镜头</button></div><div class="filter"><button class="active" data-filter="all">全部类型</button><button data-filter="重点AI">重点AI画面</button><button data-filter="原作参考">原作参考</button><button data-filter="转场/氛围">转场/氛围</button></div></div>
 <div id="episodeIntro" class="section"><h2 id="epTitle">上集：一个寻找火龙的少年，遇见渴望归属的少女</h2><p id="epDesc">情绪主线：纳兹寻找伊古尼尔；露西寻找能接纳自己的公会。两条“寻找”在哈鲁吉翁交汇。结尾停在纳兹邀请露西加入妖精的尾巴，形成明确追看点。</p><div class="progress"><span id="progressBar"></span></div><p id="countLabel">上集 10 个镜头 · 建议成片约 4—6 分钟（可按口播节奏延长）</p></div>
 <div id="shots" class="shots"></div>
+<div class="section"><h2>全片字幕规范｜中文解说为主，原作对白准确翻译</h2><p>成片以简体中文字幕为主。旁白字幕必须与口播逐字对应；原作人物对白如保留日语原声，应单独配准确中文字幕，并与解说字幕明显区分。不得把AI编写的解说词伪装成原作人物台词，也不得编造原作对白。</p><p><b>原作字幕处理：</b>优先使用合法来源中画面干净、无硬字幕的素材；若只有日文硬字幕版本，先判断字幕是否遮挡关键信息，不要为了去字幕破坏人物、动作或构图。必要时可谨慎裁切、局部遮挡或重新构图，再叠加准确中文字幕。不要把日文字幕和中文解说字幕长期叠成两层，避免画面拥挤。</p><p><b>字幕样式：</b>解说字幕默认画面底部安全区，白字＋深色描边/半透明阴影，单行优先、最多两行；重点词可用暖黄色高亮。人物对白字幕与解说字幕保持不同位置或样式。字幕时间应跟随实际配音波形调整，网页给出的时间仅为剪辑起始参考，不是原作动画时间码。</p><p><b>声音规则：</b>解说旁白清晰置前；关键原作对白可保留日语原声并降低BGM；无关原声可适度压低，但重要动作音效尽量保留。AI补充画面不生成任何画面内文字或字幕，后期统一添加。</p></div>
 <div class="section refs"><h2>原作核对与制作说明</h2><p>本段剧情整体属于《妖精的尾巴》初始“马卡欧篇”：漫画第1—3话，动画第1—2集。上集波拉事件主要对应漫画第1话 / 动画第1集；下集公会与罗密欧求助涉及漫画第2话，哈可贝山营救马卡欧主要对应漫画第3话 / 动画第2集。</p><p>参考资料：<a href="https://fairytail.fandom.com/wiki/Chapter_1" target="_blank">漫画第1话资料</a> · <a href="https://fairytail.fandom.com/wiki/Chapter_2" target="_blank">漫画第2话资料</a> · <a href="https://fairytail.fandom.com/wiki/Chapter_3" target="_blank">漫画第3话资料</a> · <a href="https://fairytail.fandom.com/wiki/Episode_1" target="_blank">动画第1集资料</a> · <a href="https://fairytail.fandom.com/wiki/Macao_arc" target="_blank">马卡欧篇总览</a></p><p><b>核对提醒：</b>网页中的集数/话数是剧情段落级定位，不代表逐帧时间码。实际剪辑时请以你手头合法来源的正片/漫画画面复核时间点。动画与漫画镜头编排可能有差异。AI画面属于辅助视觉重现，不能冒充原作截图。</p><p><b>版权提醒：</b>AI重绘、角色形象生成、动画片段混剪和音乐使用不自动获得商业授权。发布前请核对平台规则、素材授权与AI生成内容标识要求。</p></div>
 <div class="footer">本网页为本地交互式制作清单。复制按钮只复制对应提示词；原作动画是剧情主体，AI素材为可选补充；请按镜头编号管理生成文件，例如 U01_img、U01_video、D01_img、D01_video。</div>
 </main>
@@ -88,11 +106,43 @@ function originalPlan(id, visual){
  if(dialog) return "优先保留原作人物表情、对话反应和事件发生镜头；若画面不足，再插入短AI补景，随后回到原作。";
  return "先找原作建立场景或人物状态的镜头；AI只补充远景、空镜、气氛或情绪停顿，不改变事件内容。";
 }
+function subtitleSegments(text){
+ const parts=(text||"").split(/(?<=[。！？；])/).map(x=>x.trim()).filter(Boolean);
+ return parts.length?parts:[text||""];
+}
+
+const originalDialogueShots = new Set(["U05","U06","U07","U08","U10","D01","D02","D03","D04","D06","D08","D09","D10"]);
+const actionSoundShots = new Set(["U09","D05","D06","D07","D08","D09"]);
+function audioPlan(s){
+ const hasDialogue=originalDialogueShots.has(s.n);
+ const hasAction=actionSoundShots.has(s.n);
+ if(hasDialogue){
+   return `<p><b>音量主次：</b>解说为主（旁白峰值参考 -6 至 -3 dBFS）；原作人物对白只在关键台词处短暂升高，建议对白出现时暂停或压低旁白，避免两路人声打架。</p><p><b>原声取用：</b>需要原剧情人声＋对应现场环境声；背景音乐不必照搬原片，建议单独铺解说BGM。若原片环境声干净且有临场感可保留，原片BGM通常压低或替换。</p><p><b>混音参考：</b>旁白期间原片环境/底噪约比旁白低 18–24 dB；对白段落让原剧情人声成为主声，BGM再压低 6–10 dB；按实际素材听感调整。</p>`;
+ }
+ if(hasAction){
+   return `<p><b>音量主次：</b>解说仍为主；关键攻击、坠落、救援、揭晓瞬间可短暂让原作动作声/音效突出，旁白可在动作重音处留半拍，不要全程盖住动作声。</p><p><b>原声取用：</b>保留原剧情动作人声（呼喊、喘息等确实重要时）＋关键动作音效；环境声按需保留。原片背景音乐通常不必完整保留，可压低或替换为统一BGM。</p><p><b>混音参考：</b>旁白峰值参考 -6 至 -3 dBFS；动作音效可在关键点短暂接近旁白响度，但避免刺耳爆音；BGM在旁白下方约 18–24 dB。</p>`;
+ }
+ return `<p><b>音量主次：</b>解说明显为主，旁白峰值参考 -6 至 -3 dBFS；原作环境声只作氛围底层，不要与旁白争抢。</p><p><b>原声取用：</b>通常只需少量原剧情环境声/场景声（港口、人群、风声等）作真实感；没有必要保留原片整段人物对白或原片BGM。背景音乐建议单独选配。</p><p><b>混音参考：</b>原作环境声约比旁白低 18–24 dB；BGM约低 20–26 dB，按手机外放仍能听清旁白为准。</p>`;
+}
+function subtitleMarkup(s){
+ const text=narration[s.n]||"此镜头口播待补充。";
+ const parts=subtitleSegments(text);
+ const total=s.dur.match(/(\d+)\s*[—–-]\s*(\d+)/);
+ const low=total?Number(total[1]):12, high=total?Number(total[2]):18;
+ const span=Math.max(4,Math.round((low+high)/2));
+ const step=span/parts.length;
+ const rows=parts.map((part,i)=>{
+   const start=(i*step).toFixed(1), end=Math.min(span,(i+1)*step).toFixed(1);
+   return `<li><span class="subtime">约 ${start}s–${end}s</span><span class="subline">${esc(part)}</span></li>`;
+ }).join("");
+ return `<div class="field subtitleField"><b>字幕制作｜本镜头执行清单</b><p><b>原作字幕处理：</b>优先使用无硬字幕素材；如原片带日文硬字幕，先检查是否遮挡关键信息，必要时谨慎裁切/局部遮挡/重新构图，再添加中文字幕。不要为了去字幕破坏原画面。</p><p><b>字幕类型：</b>中文解说字幕（与本镜头口播逐字对应）；若保留重要日语原声对白，另加人物对白中文字幕，必须依据原作准确翻译，不用解说词代替对白。</p><p><b>中文字幕内容与时间：</b>以下按口播句子拆分，时间从本镜头开始计算，属于初剪参考；最终须按实际配音语速和停顿微调。</p><ol class="subtitleList">${rows}</ol><p><b>位置与样式：</b>解说字幕放画面底部安全区，白字＋深色描边，最多两行；重点词可用暖黄色。人物对白字幕与解说字幕区分位置/样式，避免同时堆叠。</p><div class="audioPlan"><b>声音主次与原声取用｜本镜头混音指令</b>${audioPlan(s)}</div><p><b>统一原则：</b>旁白、原作人物对白不要同时抢主位；原作BGM与后期BGM通常二选一或明显错开。AI画面不烧录字幕，统一后期添加。</p></div>`;
+}
 function render(){
  let list=shots.filter(s=>(tab==="all"||s.ep===tab)&&(filter==="all"||s.type.includes(filter)));
  document.getElementById("shots").innerHTML=list.map(s=>`<article class="shot"><div class="shothead"><span class="num">${s.n}</span><h3>${s.title}</h3><span class="duration">${s.dur}</span></div><div class="shotbody"><div class="tags">${s.type.map(t=>`<span class="tag">${t}</span>`).join("")}<span class="tag source">原作定位</span></div>
  <div class="field"><b>原作动画 / 漫画对应</b><p class="sourceText">${s.source}</p></div>
  <div class="field"><b>对应口播文案</b><p>${narration[s.n] || "此镜头口播待补充。"}</p></div>
+ ${subtitleMarkup(s)}
  <div class="field"><b>画面来源与使用优先级</b><p>${sourcePlan(s.n)}</p></div>
  <div class="field"><b>原作画面使用建议</b><p>${originalPlan(s.n, s.visual)}</p></div>
  <div class="field"><b>画面内容 / 镜头设计</b><p>${s.visual}</p></div>
@@ -104,7 +154,7 @@ function render(){
  <details class="prompt"><summary>需要AI补充时，展开图片生成提示词</summary><p id="${s.n}_img">${esc(s.img)}</p><div class="copyrow"><button class="copy" data-copy="${s.n}_img">复制图片提示词</button></div></details>
  <div class="note"><b>四视图规则：</b>本镜头默认不单独制作四视图。只有当这里的AI角色或场景会在多个镜头反复出现、且需要锁定造型时，才回到上方资产区制作四视图参考；否则跳过。</div>
  <details class="prompt"><summary>展开 AI 图生视频提示词</summary><p id="${s.n}_vid">${esc(s.vid)}</p><div class="copyrow"><button class="copy" data-copy="${s.n}_vid">复制视频提示词</button></div></details>
- <div class="copyrow"><button class="copy" data-copy="${s.n}_all">复制本镜头制作信息</button></div><p id="${s.n}_all" class="hidden">${s.n}｜${s.title}\\n口播文案：${narration[s.n] || ""}\\n原作：${s.source}\\n画面：${s.visual}\\nAI辅助：${s.ai}\\n重点：${s.focus}\\n剪辑特效：${s.edit}\\nBGM：${s.bgm}\\n剪辑建议：${s.advice}\\n图片提示词：${s.img}\\n图生视频提示词：${s.vid}</p>
+ <div class="copyrow"><button class="copy" data-copy="${s.n}_all">复制本镜头制作信息</button></div><p id="${s.n}_all" class="hidden">${s.n}｜${s.title}\\n口播文案：${narration[s.n] || ""}\n字幕规范：中文解说字幕逐字对应口播；原作硬字幕先评估，重要日语对白另配准确中文字幕；字幕底部安全区、白字深描边、重点词暖黄高亮。\n原作：${s.source}\\n画面：${s.visual}\\nAI辅助：${s.ai}\\n重点：${s.focus}\\n剪辑特效：${s.edit}\\nBGM：${s.bgm}\\n剪辑建议：${s.advice}\\n图片提示词：${s.img}\\n图生视频提示词：${s.vid}</p>
  </div></article>`).join("");
  document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{let el=document.getElementById(b.dataset.copy);let t=el.innerText||el.textContent;navigator.clipboard.writeText(t).then(()=>{let old=b.textContent;b.textContent="已复制";setTimeout(()=>b.textContent=old,1100)}).catch(()=>alert("复制失败，请手动选择文本"))});
  let active=tab==="all"?"up":tab; document.getElementById("epTitle").textContent=tab==="all"?"全部上下集分镜":intro[active][0];
@@ -115,5 +165,18 @@ function render(){
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));render()});
 document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));render()});
 document.querySelectorAll(".promptbox .copy").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(document.getElementById(b.dataset.copy).innerText).then(()=>{b.textContent="已复制";setTimeout(()=>b.textContent="复制",1000)})});
+
+function renderVoiceover(){
+ const groups=[["上集｜纳兹与露西的相遇",["U01","U02","U03","U04","U05","U06","U07","U08","U09","U10"]],["下集｜马卡欧营救与父子团聚",["D01","D02","D03","D04","D05","D06","D07","D08","D09","D10"]]];
+ const target=document.getElementById("voiceoverLines");
+ target.innerHTML=groups.map(([title,ids])=>`<div class="voiceGroup"><h3>${title}</h3>${ids.map(id=>{
+   const sentences=subtitleSegments(narration[id]||"");
+   return sentences.map((line,i)=>`<div class="voiceLine"><span class="voiceId">${id}${sentences.length>1?` · ${i+1}`:""}</span><span class="voiceText">${esc(line)}${i===sentences.length-1?` <span class="pause">[句末自然停顿]</span>`:""}</span></div>`).join("");
+ }).join("")}</div>`).join("");
+}
+
+renderVoiceover();
+const copyVoiceover=document.getElementById("copyVoiceover");
+copyVoiceover.onclick=()=>{const lines=[["上集｜纳兹与露西的相遇",["U01","U02","U03","U04","U05","U06","U07","U08","U09","U10"]],["下集｜马卡欧营救与父子团聚",["D01","D02","D03","D04","D05","D06","D07","D08","D09","D10"]]].map(([title,ids])=>title+"\\n"+ids.map(id=>id+"："+subtitleSegments(narration[id]||"").join("\\n")).join("\\n")).join("\\n\\n");navigator.clipboard.writeText(lines).then(()=>{copyVoiceover.textContent="已复制全片配音稿";setTimeout(()=>copyVoiceover.textContent="复制全片AI配音分句稿",1400)}).catch(()=>alert("复制失败，请手动选择下方文案"))};
 render();
 </script></body></html>
