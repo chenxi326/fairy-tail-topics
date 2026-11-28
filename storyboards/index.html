@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11101c">
+<title>分镜制作台目录｜妖精的尾巴</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#302448,#11101c 65%);color:#f7f2ff;font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+.wrap{max-width:900px;margin:auto;padding:22px 15px 45px}.hero,.item{border:1px solid #514565;border-radius:19px;background:#211d35d9}
+.hero{padding:26px 22px}.kicker{color:#f3c86a;font-size:12px;letter-spacing:2px;font-weight:800}
+h1{font-size:clamp(27px,6vw,40px);margin:10px 0}p{color:#c5bfd3;line-height:1.7;margin:7px 0}
+a{color:inherit}.back{display:inline-block;text-decoration:none;border:1px solid #77658f;border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:14px}
+.list{display:grid;gap:12px;margin-top:18px}.item{padding:17px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.item h2{font-size:17px;margin:0 0 5px}.item p{font-size:13px;margin:0}.open{white-space:nowrap;text-decoration:none;background:#f3c86a;color:#21182a;border-radius:10px;padding:9px 13px;font-weight:800;font-size:13px}
+.status{font-size:12px;color:#c5bfd3;margin-top:12px}.empty{padding:22px;border:1px dashed #625674;border-radius:14px;color:#c5bfd3}
+@media(max-width:560px){.item{align-items:flex-start;flex-direction:column}.open{align-self:flex-start}.hero{padding:22px 17px}}
+</style></head>
+<body><main class="wrap">
+<a class="back" href="../index.html">← 返回创作工作台首页</a>
+<header class="hero"><div class="kicker">FAIRY TAIL · STORYBOARD LIBRARY</div>
+<h1>分镜制作台目录</h1>
+<p>所有篇章的分镜网页集中在这里。以后新增分镜网页，只需把新的 HTML 文件上传到 GitHub 的 <b>storyboards</b> 文件夹，目录会自动发现并显示它。</p>
+</header>
+<div id="list" class="list"><div class="empty">正在读取分镜目录……</div></div>
+<div id="status" class="status">目录来源：GitHub 公共仓库</div>
+</main>
+<script>
+const owner="chenxi326", repo="fairy-tail-topics", folder="storyboards";
+const list=document.getElementById("list"), status=document.getElementById("status");
+function prettyName(file){
+  return file.replace(/\.html?$/i,"").replace(/[-_]+/g," ").replace(/\b\w/g,c=>c.toUpperCase());
+}
+async function load(){
+  try{
+    const url=`https://api.github.com/repos/${owner}/${repo}/contents/${folder}`;
+    const res=await fetch(url,{headers:{Accept:"application/vnd.github+json"}});
+    if(!res.ok) throw new Error("GitHub目录暂时无法读取（"+res.status+"）");
+    const files=await res.json();
+    const pages=files.filter(x=>x.type==="file" && /\.html?$/i.test(x.name) && x.name.toLowerCase()!=="index.html")
+      .sort((a,b)=>a.name.localeCompare(b.name));
+    if(!pages.length){list.innerHTML='<div class="empty">目录里还没有分镜网页。上传新的 HTML 文件后，它会自动出现在这里。</div>';return;}
+    list.innerHTML=pages.map((f,i)=>`<article class="item"><div><h2>${String(i+1).padStart(2,"0")}｜${prettyName(f.name)}</h2><p>${f.name}</p></div><a class="open" href="./${encodeURIComponent(f.name)}">进入制作台 →</a></article>`).join("");
+    status.textContent=`已自动读取 ${pages.length} 个分镜制作台。新增网页后刷新本页即可看到。`;
+  }catch(e){
+    list.innerHTML='<div class="empty">暂时无法自动读取目录。请检查网络，稍后刷新；也可以直接从 GitHub Pages 目录重新打开。</div>';
+    status.textContent=e.message+"。";
+  }
+}
+load();
+</script></body></html>
